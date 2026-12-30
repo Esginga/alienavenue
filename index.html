@@ -1,1 +1,609 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Alien Avenue – Build. Recruit. Survive."><title>Build. Recruit. Survive. | Alien Avenue</title><link rel="icon" href="images/app-icon.jpeg"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><header><nav aria-label="Navigation"><a class="brand" data-page="index.html" href="index.html"><img src="images/app-icon.jpeg" alt="">Alien Avenue</a><a data-page="index.html" href="index.html"><span data-lang="de">Spiel</span><span data-lang="en" hidden>Game</span></a><a data-page="support.html" href="support.html"><span data-lang="de">Support</span><span data-lang="en" hidden>Support</span></a><a data-page="privacy.html" href="privacy.html"><span data-lang="de">Datenschutz</span><span data-lang="en" hidden>Privacy</span></a><a data-page="impressum.html" href="impressum.html"><span data-lang="de">Impressum</span><span data-lang="en" hidden>Legal notice</span></a><div><button data-switch="de" aria-pressed="true">DE</button> <button data-switch="en" aria-pressed="false">EN</button></div></nav></header><main><img class="hero" src="images/hero.webp" alt="Alien Avenue – Build. Recruit. Survive."><section class="intro"><img src="images/app-icon.jpeg" alt="App icon"><div data-lang="de"><h1>Deine Stadt. Deine Crew.</h1><p>Baue deine eigene Stadt, rekrutiere einzigartige Charaktere und verteidige deine Straßen gegen außerirdische Angreifer. Entdecke neue Gebäude und Fähigkeiten und stelle dich mächtigen Bossen.</p></div><div data-lang="en" hidden><h1>Your city. Your crew.</h1><p>Build your own city, recruit unique characters and defend your streets against alien invaders. Discover new buildings and abilities and face powerful bosses.</p></div></section><div class="grid"><article class="tile"><img loading="lazy" src="images/build.webp" alt="Build your city"><div data-lang="de"><h2>Baue deine Stadt</h2><p>Erweitere deine Stadt mit neuen Gebäuden und Etagen.</p></div><div data-lang="en" hidden><h2>Build your city</h2><p>Expand your city with new buildings and floors.</p></div></article><article class="tile"><img loading="lazy" src="images/recruit.webp" alt="Recruit your crew"><div data-lang="de"><h2>Rekrutiere deine Crew</h2><p>Kombiniere Worker und Supporter mit besonderen Fähigkeiten.</p></div><div data-lang="en" hidden><h2>Recruit your crew</h2><p>Combine workers and supporters with unique abilities.</p></div></article><article class="tile"><img loading="lazy" src="images/defeat.webp" alt="Defeat enemies"><div data-lang="de"><h2>Besiege deine Gegner</h2><p>Verteidige deine Stadt gegen Aliens und Bosse.</p></div><div data-lang="en" hidden><h2>Defeat enemies</h2><p>Defend your city against aliens and bosses.</p></div></article><article class="tile"><img loading="lazy" src="images/collection.webp" alt="Expand your collection"><div data-lang="de"><h2>Erweitere deine Sammlung</h2><p>Entdecke Charaktere, Gebäude und Gegner.</p></div><div data-lang="en" hidden><h2>Expand your collection</h2><p>Discover characters, buildings and enemies.</p></div></article></div></main><footer><div><img src="images/logo.jpeg" alt="Alien Avenue"><p><a data-page="index.html" href="index.html"><span data-lang="de">Spiel</span><span data-lang="en" hidden>Game</span></a><a data-page="support.html" href="support.html"><span data-lang="de">Support</span><span data-lang="en" hidden>Support</span></a><a data-page="privacy.html" href="privacy.html"><span data-lang="de">Datenschutz</span><span data-lang="en" hidden>Privacy</span></a><a data-page="impressum.html" href="impressum.html"><span data-lang="de">Impressum</span><span data-lang="en" hidden>Legal notice</span></a></p><small>© 2026 Stefan Henning · Alien Avenue</small></div></footer></body></html>
+<!DOCTYPE html>
+
+<html lang="de">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <meta name="description" content="Alien Avenue – Build. Recruit. Survive.">
+
+    <title>Build. Recruit. Survive. | Alien Avenue</title>
+
+    <link rel="icon" href="images/app-icon.jpeg">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <nav aria-label="Navigation">
+
+        <a class="brand" data-page="index.html" href="index.html">
+
+            <img src="images/app-icon.jpeg" alt="">
+
+            Alien Avenue
+
+        </a>
+
+        <a data-page="index.html" href="index.html">
+
+            <span data-lang="de">Spiel</span>
+
+            <span data-lang="en" hidden>Game</span>
+
+        </a>
+
+        <a data-page="support.html" href="support.html">
+
+            <span data-lang="de">Support</span>
+
+            <span data-lang="en" hidden>Support</span>
+
+        </a>
+
+        <a data-page="privacy.html" href="privacy.html">
+
+            <span data-lang="de">Datenschutz</span>
+
+            <span data-lang="en" hidden>Privacy</span>
+
+        </a>
+
+        <a data-page="impressum.html" href="impressum.html">
+
+            <span data-lang="de">Impressum</span>
+
+            <span data-lang="en" hidden>Legal notice</span>
+
+        </a>
+
+        <div>
+
+            <button data-switch="de" aria-pressed="true">DE</button>
+
+            <button data-switch="en" aria-pressed="false">EN</button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <img class="hero"
+
+         src="images/hero.webp"
+
+         alt="Alien Avenue – Build. Recruit. Survive.">
+
+    <section class="intro">
+
+        <img src="images/app-icon.jpeg" alt="App icon">
+
+        <div data-lang="de">
+
+            <h1>Deine Stadt. Deine Crew.</h1>
+
+            <p>
+
+                Baue deine eigene Stadt, rekrutiere einzigartige
+
+                Charaktere und verteidige deine Straßen gegen
+
+                außerirdische Angreifer. Entdecke neue Gebäude
+
+                und Fähigkeiten und stelle dich mächtigen Bossen.
+
+            </p>
+
+        </div>
+
+        <div data-lang="en" hidden>
+
+            <h1>Your city. Your crew.</h1>
+
+            <p>
+
+                Build your own city, recruit unique characters
+
+                and defend your streets against alien invaders.
+
+                Discover new buildings and abilities and face
+
+                powerful bosses.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <div class="grid">
+
+        <article class="tile">
+
+            <img loading="lazy"
+
+                 src="images/build.webp"
+
+                 alt="Build your city">
+
+            <div data-lang="de">
+
+                <h2>Baue deine Stadt</h2>
+
+                <p>Erweitere deine Stadt mit neuen Gebäuden und Etagen.</p>
+
+            </div>
+
+            <div data-lang="en" hidden>
+
+                <h2>Build your city</h2>
+
+                <p>Expand your city with new buildings and floors.</p>
+
+            </div>
+
+        </article>
+
+        <article class="tile">
+
+            <img loading="lazy"
+
+                 src="images/recruit.webp"
+
+                 alt="Recruit your crew">
+
+            <div data-lang="de">
+
+                <h2>Rekrutiere deine Crew</h2>
+
+                <p>Kombiniere Worker und Supporter mit besonderen Fähigkeiten.</p>
+
+            </div>
+
+            <div data-lang="en" hidden>
+
+                <h2>Recruit your crew</h2>
+
+                <p>Combine workers and supporters with unique abilities.</p>
+
+            </div>
+
+        </article>
+
+        <article class="tile">
+
+            <img loading="lazy"
+
+                 src="images/defeat.webp"
+
+                 alt="Defeat enemies">
+
+            <div data-lang="de">
+
+                <h2>Besiege deine Gegner</h2>
+
+                <p>Verteidige deine Stadt gegen Aliens und Bosse.</p>
+
+            </div>
+
+            <div data-lang="en" hidden>
+
+                <h2>Defeat enemies</h2>
+
+                <p>Defend your city against aliens and bosses.</p>
+
+            </div>
+
+        </article>
+
+        <article class="tile">
+
+            <img loading="lazy"
+
+                 src="images/collection.webp"
+
+                 alt="Expand your collection">
+
+            <div data-lang="de">
+
+                <h2>Erweitere deine Sammlung</h2>
+
+                <p>Entdecke Charaktere, Gebäude und Gegner.</p>
+
+            </div>
+
+            <div data-lang="en" hidden>
+
+                <h2>Expand your collection</h2>
+
+                <p>Discover characters, buildings and enemies.</p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <!-- CREDITS & LICENSES -->
+
+    <section id="credits"
+
+             style="margin-top:48px; margin-bottom:40px;">
+
+        <article class="tile">
+
+            <div data-lang="de">
+
+                <h2>Credits &amp; Lizenzen</h2>
+
+                <p>
+
+                    Alien Avenue ist ein unabhängiges Spiel.
+
+                    Vielen Dank an alle Künstler und Musiker,
+
+                    die zur Entstehung dieses Spiels beigetragen haben.
+
+                </p>
+
+                <h3>Spieldesign &amp; Entwicklung</h3>
+
+                <p>Stefan Henning</p>
+
+                <h3>KI-Unterstützung</h3>
+
+                <p>
+
+                    ChatGPT von OpenAI –
+
+                    Programmierung, Konzepte und Grafiken.
+
+                </p>
+
+                <h3>Grafiken &amp; visuelle Effekte</h3>
+
+                <p>
+
+                    Stefan Henning<br>
+
+                    Robert Brooks<br>
+
+                    Untied Games
+
+                </p>
+
+                <p>
+
+                    Lizenzierte Grafikpakete von
+
+                    <a href="https://www.gamedevmarket.net/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        GameDev Market
+
+                    </a>.
+
+                </p>
+
+                <h3>Musik</h3>
+
+                <p>
+
+                    <strong>Happy Tune</strong><br>
+
+                    von syncopika<br>
+
+                    Lizenz:
+
+                    <a href="https://creativecommons.org/licenses/by/3.0/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        Creative Commons Attribution 3.0
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <strong>Bustling City</strong><br>
+
+                    von Bryan Wysopal<br>
+
+                    Lizenz:
+
+                    <a href="https://creativecommons.org/licenses/by/4.0/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        Creative Commons Attribution 4.0
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <strong>Boss Fight</strong><br>
+
+                    von Lisboa<br>
+
+                    Lizenz:
+
+                    <a href="https://creativecommons.org/publicdomain/zero/1.0/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        CC0 1.0 – Public Domain Dedication
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    Musikquelle:
+
+                    <a href="https://opengameart.org/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        OpenGameArt.org
+
+                    </a>
+
+                </p>
+
+                <h3>Besonderer Dank</h3>
+
+                <p>
+
+                    An meine Familie, meine Freunde und alle,
+
+                    die geholfen haben, diese Stadt zum Leben
+
+                    zu erwecken.
+
+                </p>
+
+                <p><strong>Vielen Dank fürs Spielen!</strong></p>
+
+            </div>
+
+            <div data-lang="en" hidden>
+
+                <h2>Credits &amp; Licenses</h2>
+
+                <p>
+
+                    Alien Avenue is an independent game.
+
+                    Special thanks to all the artists and musicians
+
+                    who contributed to the creation of this game.
+
+                </p>
+
+                <h3>Game Design &amp; Development</h3>
+
+                <p>Stefan Henning</p>
+
+                <h3>AI Assistance</h3>
+
+                <p>
+
+                    ChatGPT by OpenAI –
+
+                    Programming, concepts and artwork.
+
+                </p>
+
+                <h3>Art &amp; Visual Effects</h3>
+
+                <p>
+
+                    Stefan Henning<br>
+
+                    Robert Brooks<br>
+
+                    Untied Games
+
+                </p>
+
+                <p>
+
+                    Licensed graphics assets from
+
+                    <a href="https://www.gamedevmarket.net/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        GameDev Market
+
+                    </a>.
+
+                </p>
+
+                <h3>Music</h3>
+
+                <p>
+
+                    <strong>Happy Tune</strong><br>
+
+                    by syncopika<br>
+
+                    License:
+
+                    <a href="https://creativecommons.org/licenses/by/3.0/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        Creative Commons Attribution 3.0
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <strong>Bustling City</strong><br>
+
+                    by Bryan Wysopal<br>
+
+                    License:
+
+                    <a href="https://creativecommons.org/licenses/by/4.0/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        Creative Commons Attribution 4.0
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <strong>Boss Fight</strong><br>
+
+                    by Lisboa<br>
+
+                    License:
+
+                    <a href="https://creativecommons.org/publicdomain/zero/1.0/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        CC0 1.0 – Public Domain Dedication
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    Music source:
+
+                    <a href="https://opengameart.org/"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        OpenGameArt.org
+
+                    </a>
+
+                </p>
+
+                <h3>Special Thanks</h3>
+
+                <p>
+
+                    To my family, friends and everyone
+
+                    who helped bring this city to life.
+
+                </p>
+
+                <p><strong>Thank you for playing!</strong></p>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div>
+
+        <img src="images/logo.jpeg" alt="Alien Avenue">
+
+        <p>
+
+            <a data-page="index.html" href="index.html">
+
+                <span data-lang="de">Spiel</span>
+
+                <span data-lang="en" hidden>Game</span>
+
+            </a>
+
+            <a href="index.html#credits">
+
+                <span data-lang="de">Credits &amp; Lizenzen</span>
+
+                <span data-lang="en" hidden>Credits &amp; Licenses</span>
+
+            </a>
+
+            <a data-page="support.html" href="support.html">
+
+                <span data-lang="de">Support</span>
+
+                <span data-lang="en" hidden>Support</span>
+
+            </a>
+
+            <a data-page="privacy.html" href="privacy.html">
+
+                <span data-lang="de">Datenschutz</span>
+
+                <span data-lang="en" hidden>Privacy</span>
+
+            </a>
+
+            <a data-page="impressum.html" href="impressum.html">
+
+                <span data-lang="de">Impressum</span>
+
+                <span data-lang="en" hidden>Legal notice</span>
+
+            </a>
+
+        </p>
+
+        <small>© 2026 Stefan Henning · Alien Avenue</small>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
